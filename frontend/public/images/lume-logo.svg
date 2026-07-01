@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="80" viewBox="0 0 320 80">
+  <rect width="320" height="80" fill="#10151E"/>
+  <text x="32" y="56" font-family="'Barlow Condensed', 'Arial Narrow', sans-serif" font-size="46" font-weight="600" letter-spacing="14" fill="#F8F7F3">LUME</text>
+  <circle cx="300" cy="48" r="5" fill="#C4A86A"/>
+</svg>

@@ -1,0 +1,22 @@
+# Production override for lume.vn (behind host nginx + Cloudflare).
+# Usage:
+#   docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d --build
+#
+# LUME is a single Go container serving BOTH the site and the API. It binds to
+# 127.0.0.1 only; host nginx reverse-proxies lume.vn (canonical) + www.lume.vn,
+# and lume.9bricks.com (mirror) + api-lume.9bricks.com to it.
+services:
+  lume:
+    restart: unless-stopped
+    environment:
+      LUME_ADDR: ":8080"
+      LUME_DATA_DIR: "/app/data"
+      LUME_SITE_URL: "https://lume.vn"
+      LUME_ADMIN_USER: "admin"
+      LUME_ADMIN_PASS: "Lume@2026"
+      LUME_SECRET: "139cae10b50060e778ef87eb414984ff13c999247030a85f4920203dff6ed491"
+    ports: !override
+      - "127.0.0.1:18110:8080"
+
+volumes:
+  lume_data:

@@ -1,0 +1,1306 @@
+{
+  "seo": {
+    "siteUrl": "https://lume.vn",
+    "brand": "LUME",
+    "logo": "/images/lume-logo.jpeg",
+    "title": {
+      "vi": "LUME — Nơi tài sản trở thành di sản | Asset Stewardship Platform",
+      "en": "LUME — Where Assets Become Legacy | Asset Stewardship Platform"
+    },
+    "description": {
+      "vi": "LUME là nền tảng quản trị và khai thác tài sản cao cấp, giúp chủ sở hữu bảo vệ giá trị tài sản, tối ưu hiệu quả vận hành và xây dựng di sản bền vững qua nhiều thế hệ.",
+      "en": "LUME is a premium asset stewardship platform helping owners protect asset value, optimize operating performance and build enduring legacies across generations."
+    },
+    "keywords": {
+      "vi": "quản trị tài sản, khai thác tài sản, biệt thự cao cấp, quản lý lưu trú, family office, hoạch định di sản, LUME",
+      "en": "asset stewardship, wealth preservation, luxury villa management, hospitality management, family office, legacy planning, LUME"
+    },
+    "ogImage": "/images/og-lume.jpg"
+  },
+  "nav": [
+    {
+      "label": {
+        "vi": "Dịch Vụ",
+        "en": "Services"
+      },
+      "href": "#services"
+    },
+    {
+      "label": {
+        "vi": "Thành Tích",
+        "en": "Track Record"
+      },
+      "href": "#stats"
+    },
+    {
+      "label": {
+        "vi": "Triết Lý",
+        "en": "Philosophy"
+      },
+      "href": "#philosophy"
+    },
+    {
+      "label": {
+        "vi": "Khách Hàng",
+        "en": "Clients"
+      },
+      "href": "#testimonials"
+    },
+    {
+      "label": {
+        "vi": "Liên Hệ",
+        "en": "Contact"
+      },
+      "href": "#contact"
+    }
+  ],
+  "hero": {
+    "eyebrow": {
+      "vi": "Quản lý tài sản · Di sản bền vững",
+      "en": "Asset Management · Enduring Legacy"
+    },
+    "headline": {
+      "vi": "Nơi tài sản",
+      "en": "Where assets"
+    },
+    "headlineEm": {
+      "vi": "trở thành",
+      "en": "become"
+    },
+    "headlineEnd": {
+      "vi": "di sản",
+      "en": "legacy"
+    },
+    "sub": {
+      "vi": "Chúng tôi không chỉ bảo vệ tài sản của bạn — chúng tôi biến từng quyết định đầu tư thành nền tảng cho một di sản trường tồn, vững vàng qua nhiều thế hệ.",
+      "en": "We don't merely protect your wealth — we turn every investment decision into the foundation of an enduring legacy that holds firm across generations."
+    },
+    "ctaPrimary": {
+      "vi": "Bắt đầu hành trình",
+      "en": "Begin the journey"
+    },
+    "ctaSecondary": {
+      "vi": "Khám phá dịch vụ",
+      "en": "Explore services"
+    },
+    "scrollLabel": {
+      "vi": "Cuộn xuống",
+      "en": "Scroll"
+    },
+    "statsCaption": {
+      "vi": "Kết quả nổi bật 2024",
+      "en": "2024 Highlights"
+    },
+    "statsBadge": {
+      "vi": "Top 5 Công ty QLTS Uy Tín 2024",
+      "en": "Top 5 Trusted Wealth Firms 2024"
+    },
+    "stats": [
+      {
+        "value": {
+          "vi": "₫2.4T+",
+          "en": "₫2.4T+"
+        },
+        "label": {
+          "vi": "Tổng tài sản quản lý",
+          "en": "Total assets under management"
+        }
+      },
+      {
+        "value": {
+          "vi": "18.6%",
+          "en": "18.6%"
+        },
+        "label": {
+          "vi": "Lợi suất trung bình năm",
+          "en": "Average annual return"
+        }
+      },
+      {
+        "value": {
+          "vi": "500+",
+          "en": "500+"
+        },
+        "label": {
+          "vi": "Khách hàng tin tưởng",
+          "en": "Clients who trust us"
+        }
+      }
+    ],
+    "backgroundImage": "/images/hero.jpg"
+  },
+  "marquee": [
+    "Asset Management",
+    "Legacy Planning",
+    "Wealth Analytics",
+    "Portfolio Optimization",
+    "Estate Strategy",
+    "Investment Advisory",
+    "Risk Management",
+    "Family Office"
+  ],
+  "philosophy": {
+    "eyebrow": {
+      "vi": "Triết lý LUME",
+      "en": "The LUME philosophy"
+    },
+    "headline": {
+      "vi": "Tài sản là",
+      "en": "Wealth is the"
+    },
+    "headlineEm": {
+      "vi": "ánh sáng",
+      "en": "light"
+    },
+    "headlineEnd": {
+      "vi": "của tương lai",
+      "en": "of the future"
+    },
+    "intro": {
+      "vi": "LUME — ánh sáng. Chúng tôi tin rằng mỗi tài sản được quản lý đúng cách là một ngọn đuốc thắp sáng con đường cho thế hệ tiếp theo.",
+      "en": "LUME — light. We believe that every asset, stewarded the right way, becomes a torch that lights the path for the next generation."
+    },
+    "monogram": "L",
+    "badgeNum": {
+      "vi": "15",
+      "en": "15"
+    },
+    "badgeLabel": {
+      "vi": "Năm Kinh Nghiệm",
+      "en": "Years of Experience"
+    },
+    "principles": [
+      {
+        "num": "I",
+        "title": {
+          "vi": "Minh bạch tuyệt đối",
+          "en": "Absolute transparency"
+        },
+        "desc": {
+          "vi": "Mọi quyết định, mọi giao dịch đều được báo cáo rõ ràng. Khách hàng luôn nắm bắt tình trạng tài sản theo thời gian thực.",
+          "en": "Every decision and transaction is reported clearly. Clients always know the state of their assets in real time."
+        }
+      },
+      {
+        "num": "II",
+        "title": {
+          "vi": "Tư duy dài hạn",
+          "en": "Long-term thinking"
+        },
+        "desc": {
+          "vi": "Chúng tôi không tìm kiếm lợi nhuận ngắn hạn. Mọi chiến lược đều được xây dựng để bền vững qua nhiều thập kỷ, nhiều thế hệ.",
+          "en": "We do not chase short-term profit. Every strategy is built to endure across decades and generations."
+        }
+      },
+      {
+        "num": "III",
+        "title": {
+          "vi": "Cá nhân hóa sâu sắc",
+          "en": "Deep personalisation"
+        },
+        "desc": {
+          "vi": "Không có hai khách hàng giống nhau. Mỗi chiến lược tài sản được thiết kế riêng biệt, phù hợp với mục tiêu và giá trị của từng gia đình.",
+          "en": "No two clients are alike. Each asset strategy is designed uniquely to fit the goals and values of every family."
+        }
+      }
+    ],
+    "image": ""
+  },
+  "whoWeAre": {
+    "eyebrow": {
+      "vi": "Chúng tôi là ai",
+      "en": "Who we are"
+    },
+    "headline": {
+      "vi": "Nền tảng quản trị tài sản cao cấp",
+      "en": "A premium asset stewardship platform"
+    },
+    "lead": {
+      "vi": "LUME kết hợp giữa chiến lược tài sản, vận hành chuyên nghiệp và tối ưu doanh thu để mang lại hiệu quả toàn diện cho các tài sản giá trị cao.",
+      "en": "LUME unites asset strategy, professional operations and revenue optimization to deliver comprehensive performance for high-value assets."
+    },
+    "categories": [
+      {
+        "name": {
+          "vi": "Biệt thự cao cấp",
+          "en": "Luxury Villa"
+        },
+        "desc": {
+          "vi": "Biệt thự nghỉ dưỡng và dinh thự tư nhân.",
+          "en": "Resort villas and private estates."
+        },
+        "image": "/images/cat-villa.jpg"
+      },
+      {
+        "name": {
+          "vi": "Khách sạn boutique",
+          "en": "Boutique Hotel"
+        },
+        "desc": {
+          "vi": "Khách sạn quy mô nhỏ, bản sắc riêng.",
+          "en": "Intimate hotels with a distinct identity."
+        },
+        "image": "/images/cat-hotel.jpg"
+      },
+      {
+        "name": {
+          "vi": "Khu nghỉ dưỡng",
+          "en": "Resort"
+        },
+        "desc": {
+          "vi": "Tổ hợp nghỉ dưỡng và trải nghiệm.",
+          "en": "Integrated resort and experience complexes."
+        },
+        "image": "/images/cat-resort.jpg"
+      },
+      {
+        "name": {
+          "vi": "Căn hộ dịch vụ",
+          "en": "Serviced Apartment"
+        },
+        "desc": {
+          "vi": "Căn hộ vận hành theo tiêu chuẩn lưu trú.",
+          "en": "Apartments run to hospitality standards."
+        },
+        "image": "/images/cat-apartment.jpg"
+      },
+      {
+        "name": {
+          "vi": "Bất động sản thương mại",
+          "en": "Commercial Property"
+        },
+        "desc": {
+          "vi": "Tài sản cho thuê và khai thác thương mại.",
+          "en": "Leased and commercially operated assets."
+        },
+        "image": "/images/cat-commercial.jpg"
+      },
+      {
+        "name": {
+          "vi": "Phức hợp đa năng",
+          "en": "Mixed-use Development"
+        },
+        "desc": {
+          "vi": "Tổ hợp đa công năng quy mô lớn.",
+          "en": "Large-scale multi-purpose developments."
+        },
+        "image": "/images/cat-mixeduse.jpg"
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": {
+      "vi": "Dịch vụ cốt lõi",
+      "en": "Core services"
+    },
+    "headline": {
+      "vi": "Giải pháp toàn diện cho mọi tài sản",
+      "en": "A complete solution for every asset"
+    },
+    "lead": {
+      "vi": "Từ bất động sản đến danh mục đầu tư tài chính, chúng tôi cung cấp chiến lược quản lý tài sản được cá nhân hóa cho từng khách hàng.",
+      "en": "From real estate to financial portfolios, we deliver asset-management strategies personalised for every client."
+    },
+    "more": {
+      "vi": "Tìm hiểu thêm",
+      "en": "Learn more"
+    },
+    "items": [
+      {
+        "num": "01",
+        "name": {
+          "vi": "Asset Management",
+          "en": "Asset Management"
+        },
+        "tagline": {
+          "vi": "",
+          "en": ""
+        },
+        "desc": {
+          "vi": "Quản lý danh mục tài sản toàn diện — từ bất động sản, chứng khoán đến các tài sản thay thế. Tối ưu hóa sinh lời dài hạn với rủi ro được kiểm soát chặt chẽ.",
+          "en": "Comprehensive portfolio management — from real estate and securities to alternative assets. Optimising long-term returns with tightly controlled risk."
+        }
+      },
+      {
+        "num": "02",
+        "name": {
+          "vi": "Legacy Planning",
+          "en": "Legacy Planning"
+        },
+        "tagline": {
+          "vi": "",
+          "en": ""
+        },
+        "desc": {
+          "vi": "Hoạch định di sản thế hệ — xây dựng cấu trúc pháp lý và tài chính bảo đảm tài sản được chuyển giao an toàn, đúng ý chí và tối ưu thuế.",
+          "en": "Generational legacy planning — building the legal and financial structures that transfer wealth safely, faithfully and tax-efficiently."
+        }
+      },
+      {
+        "num": "03",
+        "name": {
+          "vi": "Wealth Analytics",
+          "en": "Wealth Analytics"
+        },
+        "tagline": {
+          "vi": "",
+          "en": ""
+        },
+        "desc": {
+          "vi": "Phân tích tài sản chuyên sâu với công cụ dữ liệu tiên tiến. Báo cáo minh bạch, định kỳ — cung cấp góc nhìn rõ ràng để ra quyết định chính xác.",
+          "en": "In-depth wealth analytics powered by advanced data tools. Transparent, periodic reporting that gives a clear view for precise decisions."
+        }
+      },
+      {
+        "num": "04",
+        "name": {
+          "vi": "Investment Advisory",
+          "en": "Investment Advisory"
+        },
+        "tagline": {
+          "vi": "",
+          "en": ""
+        },
+        "desc": {
+          "vi": "Tư vấn đầu tư chiến lược từ đội ngũ chuyên gia giàu kinh nghiệm. Phân tích thị trường chuyên sâu, định hướng đầu tư cá nhân hóa theo mục tiêu.",
+          "en": "Strategic investment advisory from a seasoned expert team. Deep market analysis and personalised investment direction aligned to your goals."
+        }
+      },
+      {
+        "num": "05",
+        "name": {
+          "vi": "Family Office",
+          "en": "Family Office"
+        },
+        "tagline": {
+          "vi": "",
+          "en": ""
+        },
+        "desc": {
+          "vi": "Dịch vụ Family Office độc lập — điều phối toàn bộ nhu cầu tài chính của gia đình từ một đầu mối, đảm bảo sự gắn kết và bảo mật tuyệt đối.",
+          "en": "An independent Family Office — coordinating a family's entire financial life from a single point, with cohesion and absolute confidentiality."
+        }
+      },
+      {
+        "num": "06",
+        "name": {
+          "vi": "Risk Management",
+          "en": "Risk Management"
+        },
+        "tagline": {
+          "vi": "",
+          "en": ""
+        },
+        "desc": {
+          "vi": "Quản trị rủi ro toàn diện — nhận diện, đánh giá và phòng ngừa các rủi ro tiềm ẩn. Bảo vệ tài sản trước biến động thị trường và pháp lý.",
+          "en": "End-to-end risk management — identifying, assessing and pre-empting hidden risks. Protecting wealth against market and legal volatility."
+        }
+      }
+    ]
+  },
+  "stats": {
+    "eyebrow": {
+      "vi": "Con số nói lên tất cả",
+      "en": "The numbers speak"
+    },
+    "headline": {
+      "vi": "15 năm",
+      "en": "15 years"
+    },
+    "headlineEm": {
+      "vi": "kiến tạo",
+      "en": "building"
+    },
+    "headlineEnd": {
+      "vi": "di sản vững bền",
+      "en": "enduring legacies"
+    },
+    "items": [
+      {
+        "value": {
+          "vi": "₫2.4T",
+          "en": "₫2.4T"
+        },
+        "label": {
+          "vi": "Tổng tài sản quản lý",
+          "en": "Total assets under management"
+        }
+      },
+      {
+        "value": {
+          "vi": "500+",
+          "en": "500+"
+        },
+        "label": {
+          "vi": "Khách hàng tin tưởng",
+          "en": "Clients who trust us"
+        }
+      },
+      {
+        "value": {
+          "vi": "18%",
+          "en": "18%"
+        },
+        "label": {
+          "vi": "Lợi suất trung bình năm",
+          "en": "Average annual return"
+        }
+      },
+      {
+        "value": {
+          "vi": "15 Năm",
+          "en": "15 Years"
+        },
+        "label": {
+          "vi": "Kinh nghiệm thị trường",
+          "en": "Years of market experience"
+        }
+      }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": {
+      "vi": "Tiếng nói khách hàng",
+      "en": "Client voices"
+    },
+    "headline": {
+      "vi": "Di sản được",
+      "en": "Legacy is"
+    },
+    "headlineEm": {
+      "vi": "xây dựng",
+      "en": "built"
+    },
+    "headlineEnd": {
+      "vi": "từ niềm tin",
+      "en": "on trust"
+    },
+    "items": [
+      {
+        "rating": 5,
+        "quote": {
+          "vi": "LUME đã giúp chúng tôi tái cơ cấu toàn bộ danh mục bất động sản. Lợi suất tăng 23% chỉ sau 18 tháng, quan trọng hơn là tâm lý an tâm tuyệt đối.",
+          "en": "LUME helped us restructure our entire real-estate portfolio. Returns rose 23% in just 18 months — and more importantly, complete peace of mind."
+        },
+        "initials": "",
+        "name": "",
+        "role": {
+          "vi": "",
+          "en": ""
+        }
+      },
+      {
+        "rating": 5,
+        "quote": {
+          "vi": "Điều tôi trân trọng nhất ở LUME là sự minh bạch. Tôi biết chính xác tài sản của mình đang ở đâu và sinh lời như thế nào, từng ngày.",
+          "en": "What I value most about LUME is the transparency. I know exactly where my assets are and how they perform — every single day."
+        },
+        "initials": "",
+        "name": "",
+        "role": {
+          "vi": "",
+          "en": ""
+        }
+      },
+      {
+        "rating": 5,
+        "quote": {
+          "vi": "Legacy planning của LUME đã giải quyết những vấn đề phức tạp mà chúng tôi loay hoay hàng năm. Thực sự là đội ngũ chuyên gia đẳng cấp.",
+          "en": "LUME's legacy planning solved complex problems we had wrestled with for years. Truly a world-class team of experts."
+        },
+        "initials": "",
+        "name": "",
+        "role": {
+          "vi": "",
+          "en": ""
+        }
+      }
+    ]
+  },
+  "method": {
+    "eyebrow": {
+      "vi": "Phương pháp LUME",
+      "en": "The LUME method"
+    },
+    "headline": {
+      "vi": "Phương pháp quản trị tài sản của LUME",
+      "en": "How LUME stewards your asset"
+    },
+    "steps": [
+      {
+        "num": "01",
+        "title": {
+          "vi": "Đánh giá tài sản",
+          "en": "Asset assessment"
+        },
+        "desc": {
+          "vi": "Khảo sát và phân tích hiện trạng.",
+          "en": "Survey and analyze the current state."
+        }
+      },
+      {
+        "num": "02",
+        "title": {
+          "vi": "Định vị thị trường",
+          "en": "Market positioning"
+        },
+        "desc": {
+          "vi": "Xác định chiến lược khai thác.",
+          "en": "Define the operating strategy."
+        }
+      },
+      {
+        "num": "03",
+        "title": {
+          "vi": "Thiết kế vận hành",
+          "en": "Operations design"
+        },
+        "desc": {
+          "vi": "Xây dựng tiêu chuẩn và quy trình.",
+          "en": "Build standards and processes."
+        }
+      },
+      {
+        "num": "04",
+        "title": {
+          "vi": "Kích hoạt doanh thu",
+          "en": "Revenue activation"
+        },
+        "desc": {
+          "vi": "Triển khai hệ thống bán hàng và marketing.",
+          "en": "Deploy sales and marketing systems."
+        }
+      },
+      {
+        "num": "05",
+        "title": {
+          "vi": "Tối ưu hiệu quả",
+          "en": "Performance optimization"
+        },
+        "desc": {
+          "vi": "Nâng cao hiệu suất vận hành.",
+          "en": "Elevate operating efficiency."
+        }
+      },
+      {
+        "num": "06",
+        "title": {
+          "vi": "Báo cáo minh bạch",
+          "en": "Transparent reporting"
+        },
+        "desc": {
+          "vi": "Cập nhật dữ liệu tài chính và tài sản định kỳ.",
+          "en": "Regular financial and asset reporting."
+        }
+      }
+    ]
+  },
+  "value": {
+    "eyebrow": {
+      "vi": "Kiến tạo giá trị",
+      "en": "Value creation"
+    },
+    "headline": {
+      "vi": "Giá trị vượt xa quản lý vận hành",
+      "en": "Value beyond operations management"
+    },
+    "pillars": [
+      {
+        "num": "01",
+        "title": {
+          "vi": "Bảo vệ tài sản",
+          "en": "Protect Assets"
+        },
+        "desc": {
+          "vi": "Duy trì và nâng cao chất lượng công trình.",
+          "en": "Maintain and enhance the quality of the property."
+        }
+      },
+      {
+        "num": "02",
+        "title": {
+          "vi": "Tối ưu doanh thu",
+          "en": "Optimize Revenue"
+        },
+        "desc": {
+          "vi": "Gia tăng hiệu quả khai thác.",
+          "en": "Increase operating effectiveness."
+        }
+      },
+      {
+        "num": "03",
+        "title": {
+          "vi": "Quản trị minh bạch",
+          "en": "Governance Transparency"
+        },
+        "desc": {
+          "vi": "Báo cáo rõ ràng và chính xác.",
+          "en": "Clear and accurate reporting."
+        }
+      },
+      {
+        "num": "04",
+        "title": {
+          "vi": "Kiến tạo di sản",
+          "en": "Build Legacy"
+        },
+        "desc": {
+          "vi": "Định hướng giá trị dài hạn cho thế hệ tiếp theo.",
+          "en": "Guide long-term value for the next generation."
+        }
+      }
+    ]
+  },
+  "portfolio": {
+    "eyebrow": {
+      "vi": "Dự án tiêu biểu",
+      "en": "Selected work"
+    },
+    "headline": {
+      "vi": "Những câu chuyện tăng trưởng",
+      "en": "Stories of growth"
+    },
+    "lead": {
+      "vi": "Các dự án được trình bày ẩn danh nhằm tôn trọng nguyên tắc bảo mật tuyệt đối của LUME.",
+      "en": "Projects are presented anonymously in keeping with LUME's principle of absolute confidentiality."
+    },
+    "occBeforeLabel": {
+      "vi": "Công suất — Trước",
+      "en": "Occupancy — Before"
+    },
+    "occAfterLabel": {
+      "vi": "Công suất — Sau",
+      "en": "Occupancy — After"
+    },
+    "revenueLabel": {
+      "vi": "Tăng trưởng doanh thu",
+      "en": "Revenue growth"
+    },
+    "cases": [
+      {
+        "type": {
+          "vi": "Biệt thự cao cấp",
+          "en": "Luxury Villa"
+        },
+        "location": {
+          "vi": "Duyên hải miền Trung",
+          "en": "Central Coast"
+        },
+        "occBefore": 35,
+        "occAfter": 82,
+        "revenueGrowth": 135,
+        "image": "/images/case-villa.jpg"
+      },
+      {
+        "type": {
+          "vi": "Khách sạn boutique",
+          "en": "Boutique Hotel"
+        },
+        "location": {
+          "vi": "Đô thị di sản",
+          "en": "Heritage City"
+        },
+        "occBefore": 48,
+        "occAfter": 89,
+        "revenueGrowth": 96,
+        "image": "/images/case-hotel.jpg"
+      },
+      {
+        "type": {
+          "vi": "Khu nghỉ dưỡng",
+          "en": "Resort"
+        },
+        "location": {
+          "vi": "Đảo nghỉ dưỡng",
+          "en": "Resort Island"
+        },
+        "occBefore": 41,
+        "occAfter": 78,
+        "revenueGrowth": 118,
+        "image": "/images/case-resort.jpg"
+      },
+      {
+        "type": {
+          "vi": "Căn hộ dịch vụ",
+          "en": "Serviced Apartment"
+        },
+        "location": {
+          "vi": "Trung tâm tài chính",
+          "en": "Financial District"
+        },
+        "occBefore": 62,
+        "occAfter": 94,
+        "revenueGrowth": 74,
+        "image": "/images/case-apartment.jpg"
+      }
+    ]
+  },
+  "governance": {
+    "eyebrow": {
+      "vi": "Nguyên tắc quản trị",
+      "en": "Governance principles"
+    },
+    "headline": {
+      "vi": "Những nguyên tắc không thay đổi",
+      "en": "The principles that never change"
+    },
+    "principles": [
+      {
+        "num": "01",
+        "title": {
+          "vi": "Integrity",
+          "en": "Integrity"
+        },
+        "desc": {
+          "vi": "Minh bạch trong mọi báo cáo.",
+          "en": "Transparency in every report."
+        }
+      },
+      {
+        "num": "02",
+        "title": {
+          "vi": "Excellence",
+          "en": "Excellence"
+        },
+        "desc": {
+          "vi": "Xuất sắc trong từng chi tiết.",
+          "en": "Excellence in every detail."
+        }
+      },
+      {
+        "num": "03",
+        "title": {
+          "vi": "Stewardship",
+          "en": "Stewardship"
+        },
+        "desc": {
+          "vi": "Tận tâm quản trị tài sản.",
+          "en": "Devoted stewardship of assets."
+        }
+      },
+      {
+        "num": "04",
+        "title": {
+          "vi": "Innovation",
+          "en": "Innovation"
+        },
+        "desc": {
+          "vi": "Liên tục đổi mới.",
+          "en": "Continuous innovation."
+        }
+      },
+      {
+        "num": "05",
+        "title": {
+          "vi": "Confidentiality",
+          "en": "Confidentiality"
+        },
+        "desc": {
+          "vi": "Bảo mật tuyệt đối.",
+          "en": "Absolute confidentiality."
+        }
+      }
+    ]
+  },
+  "governancePrinciples": {
+    "eyebrow": {
+      "vi": "Nguyên tắc Quản trị",
+      "en": "Governance Principles"
+    },
+    "title": {
+      "vi": "Nguyên tắc Quản trị Doanh nghiệp",
+      "en": "Corporate Governance Principles"
+    },
+    "updated": {
+      "vi": "Cập nhật lần cuối: tháng 6 năm 2026",
+      "en": "Last updated: June 2026"
+    },
+    "intro": [
+      {
+        "vi": "LUME là nền tảng quản trị và khai thác tài sản cao cấp, hoạt động theo pháp luật Việt Nam với cam kết bảo toàn và gia tăng giá trị tài sản được uỷ thác. Khung quản trị của chúng tôi được xây dựng trên nền tảng Luật Doanh nghiệp số 59/2020/QH14, Luật Đầu tư số 61/2020/QH14, Bộ luật Dân sự số 91/2015/QH13 và các văn bản pháp luật chuyên ngành có liên quan.",
+        "en": "LUME is a premium asset stewardship platform operating under the laws of Vietnam, committed to preserving and growing the value of the assets entrusted to us. Our governance framework is built upon the Enterprise Law No. 59/2020/QH14, the Investment Law No. 61/2020/QH14, the Civil Code No. 91/2015/QH13 and other relevant sector-specific regulations."
+      },
+      {
+        "vi": "Những nguyên tắc dưới đây định hình mọi quyết định và hành động của LUME, bảo đảm lợi ích hợp pháp của chủ sở hữu tài sản luôn được đặt lên hàng đầu, trên tinh thần minh bạch, liêm chính và tuân thủ pháp luật.",
+        "en": "The principles set out below shape every decision and action at LUME, ensuring that the lawful interests of asset owners always come first, in a spirit of transparency, integrity and full legal compliance."
+      }
+    ],
+    "sections": [
+      {
+        "num": "01",
+        "heading": {
+          "vi": "Tuân thủ pháp luật",
+          "en": "Legal Compliance"
+        },
+        "body": [
+          {
+            "vi": "LUME tuân thủ đầy đủ pháp luật Việt Nam, bao gồm Luật Doanh nghiệp 2020, Luật Đầu tư 2020, Luật Kinh doanh bất động sản 2023, Luật Nhà ở 2023 và các quy định về thuế, kế toán theo Luật Quản lý thuế số 38/2019/QH14.",
+            "en": "LUME fully complies with Vietnamese law, including the Enterprise Law 2020, the Investment Law 2020, the Law on Real Estate Business 2023, the Housing Law 2023, and tax and accounting obligations under the Law on Tax Administration No. 38/2019/QH14."
+          },
+          {
+            "vi": "Mọi hoạt động uỷ thác, quản lý và khai thác tài sản đều được lập thành văn bản, có hợp đồng rõ ràng về quyền và nghĩa vụ của các bên theo quy định của Bộ luật Dân sự 2015.",
+            "en": "All entrustment, management and asset-operation activities are documented through written contracts that clearly define the rights and obligations of each party in accordance with the Civil Code 2015."
+          }
+        ]
+      },
+      {
+        "num": "02",
+        "heading": {
+          "vi": "Trách nhiệm uỷ thác và bảo toàn tài sản",
+          "en": "Fiduciary Duty & Asset Preservation"
+        },
+        "body": [
+          {
+            "vi": "LUME hành động vì lợi ích tốt nhất của chủ sở hữu tài sản với sự cẩn trọng, trung thực và mẫn cán của một nhà quản lý chuyên nghiệp, đặt việc bảo toàn giá trị tài sản lên trước mọi mục tiêu ngắn hạn.",
+            "en": "LUME acts in the best interests of asset owners with the care, honesty and diligence of a professional steward, placing the preservation of asset value ahead of any short-term objective."
+          },
+          {
+            "vi": "Chúng tôi chỉ thực hiện các quyết định trong phạm vi được uỷ quyền hợp pháp và luôn tham vấn chủ sở hữu đối với những vấn đề trọng yếu ảnh hưởng đến tài sản.",
+            "en": "We act only within the scope of lawful authorisation and consult asset owners on all material matters affecting their assets."
+          }
+        ]
+      },
+      {
+        "num": "03",
+        "heading": {
+          "vi": "Tách bạch tài sản khách hàng",
+          "en": "Segregation of Client Assets"
+        },
+        "body": [
+          {
+            "vi": "Tài sản và dòng tiền của khách hàng được hạch toán, theo dõi và quản lý tách bạch hoàn toàn với tài sản của LUME, bảo đảm không có sự lẫn lộn hay sử dụng sai mục đích.",
+            "en": "Client assets and cash flows are accounted for, tracked and managed entirely separately from LUME's own assets, ensuring there is no commingling or misuse."
+          },
+          {
+            "vi": "Mỗi tài sản được uỷ thác đều có hồ sơ quản trị riêng, sổ sách minh bạch và có thể đối chiếu, kiểm tra bất kỳ lúc nào theo yêu cầu của chủ sở hữu.",
+            "en": "Each entrusted asset has its own stewardship file and transparent records that can be reconciled and audited at any time at the owner's request."
+          }
+        ]
+      },
+      {
+        "num": "04",
+        "heading": {
+          "vi": "Minh bạch và chế độ báo cáo",
+          "en": "Transparency & Reporting"
+        },
+        "body": [
+          {
+            "vi": "LUME cung cấp báo cáo định kỳ và đột xuất về tình trạng, hiệu quả vận hành và kết quả khai thác tài sản một cách rõ ràng, trung thực và kịp thời.",
+            "en": "LUME provides periodic and ad-hoc reports on the status, operating performance and yield of each asset in a clear, truthful and timely manner."
+          },
+          {
+            "vi": "Chủ sở hữu có quyền tiếp cận đầy đủ thông tin liên quan đến tài sản của mình và được giải trình về mọi khoản thu, chi phát sinh trong quá trình quản lý.",
+            "en": "Owners have full access to information relating to their assets and the right to a full account of all income and expenses arising from the management process."
+          }
+        ]
+      },
+      {
+        "num": "05",
+        "heading": {
+          "vi": "Quản trị xung đột lợi ích",
+          "en": "Conflict of Interest Management"
+        },
+        "body": [
+          {
+            "vi": "LUME nhận diện, công khai và xử lý mọi xung đột lợi ích tiềm tàng một cách công bằng, không để lợi ích của LUME hoặc bên thứ ba lấn át lợi ích hợp pháp của chủ sở hữu tài sản.",
+            "en": "LUME identifies, discloses and resolves any potential conflict of interest fairly, never allowing the interests of LUME or any third party to override the lawful interests of asset owners."
+          },
+          {
+            "vi": "Các giao dịch với bên liên quan đều được xem xét độc lập và phải bảo đảm điều kiện thị trường công bằng.",
+            "en": "Related-party transactions are independently reviewed and must be conducted on fair, arm's-length market terms."
+          }
+        ]
+      },
+      {
+        "num": "06",
+        "heading": {
+          "vi": "Quản trị rủi ro và kiểm soát nội bộ",
+          "en": "Risk Management & Internal Control"
+        },
+        "body": [
+          {
+            "vi": "LUME duy trì hệ thống kiểm soát nội bộ và quản trị rủi ro nhằm nhận diện, đánh giá và giảm thiểu các rủi ro pháp lý, vận hành, tài chính và thị trường ảnh hưởng đến tài sản uỷ thác.",
+            "en": "LUME maintains internal control and risk-management systems to identify, assess and mitigate the legal, operational, financial and market risks affecting entrusted assets."
+          },
+          {
+            "vi": "Mọi quy trình trọng yếu đều có phân quyền, phê duyệt nhiều cấp và lưu vết đầy đủ để bảo đảm tính chịu trách nhiệm.",
+            "en": "All material processes follow segregation of duties, multi-level approval and complete audit trails to ensure accountability."
+          }
+        ]
+      },
+      {
+        "num": "07",
+        "heading": {
+          "vi": "Phòng, chống rửa tiền và thẩm định khách hàng",
+          "en": "Anti-Money Laundering & KYC"
+        },
+        "body": [
+          {
+            "vi": "LUME thực hiện nhận biết và thẩm định khách hàng (KYC) theo Luật Phòng, chống rửa tiền số 14/2022/QH15 và các văn bản hướng dẫn, từ chối hợp tác với các nguồn tài sản không hợp pháp.",
+            "en": "LUME performs customer identification and due diligence (KYC) in accordance with the Anti-Money Laundering Law No. 14/2022/QH15 and its guiding documents, and declines to engage with any unlawful source of funds."
+          },
+          {
+            "vi": "Các giao dịch đáng ngờ được rà soát và báo cáo cho cơ quan có thẩm quyền theo đúng quy định pháp luật.",
+            "en": "Suspicious transactions are reviewed and reported to the competent authorities as required by law."
+          }
+        ]
+      },
+      {
+        "num": "08",
+        "heading": {
+          "vi": "Bảo mật thông tin",
+          "en": "Confidentiality & Information Security"
+        },
+        "body": [
+          {
+            "vi": "Thông tin của chủ sở hữu tài sản được bảo mật tuyệt đối và xử lý theo Nghị định số 13/2023/NĐ-CP về bảo vệ dữ liệu cá nhân cùng Luật An toàn thông tin mạng 2015.",
+            "en": "Information belonging to asset owners is kept strictly confidential and processed in accordance with Decree No. 13/2023/ND-CP on personal data protection and the Law on Cyber-Information Security 2015."
+          },
+          {
+            "vi": "Quyền riêng tư của khách hàng là một phần cốt lõi trong cam kết phục vụ của LUME. Xem thêm tại trang Yêu cầu Tư vấn Riêng tư.",
+            "en": "Client privacy is a core part of LUME's service commitment. See our Private Enquiry page for further detail."
+          }
+        ]
+      },
+      {
+        "num": "09",
+        "heading": {
+          "vi": "Phát triển bền vững và kiến tạo di sản",
+          "en": "Sustainability & Legacy"
+        },
+        "body": [
+          {
+            "vi": "LUME quản trị tài sản với tầm nhìn dài hạn, cân bằng giữa hiệu quả khai thác hiện tại và việc bảo tồn, gia tăng giá trị tài sản cho nhiều thế hệ.",
+            "en": "LUME stewards assets with a long-term vision, balancing present yield with the preservation and growth of value across generations."
+          },
+          {
+            "vi": "Chúng tôi đề cao trách nhiệm với cộng đồng và môi trường trong mọi quyết định vận hành và đầu tư.",
+            "en": "We uphold our responsibility to the community and the environment in every operating and investment decision."
+          }
+        ]
+      }
+    ],
+    "closing": {
+      "vi": "Các nguyên tắc quản trị này được Hội đồng quản trị LUME rà soát định kỳ và cập nhật phù hợp với thay đổi của pháp luật và thực tiễn hoạt động. Mọi câu hỏi xin liên hệ qua kênh tư vấn riêng tư của chúng tôi.",
+      "en": "These governance principles are reviewed periodically by LUME's Board and updated in line with changes in law and operating practice. For any question, please reach us through our private advisory channel."
+    }
+  },
+  "privateEnquiry": {
+    "eyebrow": {
+      "vi": "Yêu cầu Tư vấn Riêng tư",
+      "en": "Private Enquiry"
+    },
+    "title": {
+      "vi": "Tư vấn Riêng tư & Bảo vệ Dữ liệu",
+      "en": "Private Enquiry & Data Protection"
+    },
+    "updated": {
+      "vi": "Cập nhật lần cuối: tháng 6 năm 2026",
+      "en": "Last updated: June 2026"
+    },
+    "intro": [
+      {
+        "vi": "LUME thấu hiểu rằng sự riêng tư là điều kiện tiên quyết khi làm việc với những tài sản giá trị cao và những chủ sở hữu coi trọng sự kín đáo. Mọi yêu cầu tư vấn gửi đến LUME đều được tiếp nhận và xử lý với cam kết bảo mật tuyệt đối.",
+        "en": "LUME understands that privacy is a precondition when working with high-value assets and owners who value discretion. Every enquiry submitted to LUME is received and handled with a commitment to absolute confidentiality."
+      },
+      {
+        "vi": "Chính sách này mô tả cách LUME thu thập, sử dụng, lưu trữ và bảo vệ thông tin cá nhân của bạn, tuân thủ Nghị định số 13/2023/NĐ-CP về bảo vệ dữ liệu cá nhân, Bộ luật Dân sự 2015 và Luật Bảo vệ quyền lợi người tiêu dùng số 19/2023/QH15.",
+        "en": "This policy describes how LUME collects, uses, stores and protects your personal information in compliance with Decree No. 13/2023/ND-CP on personal data protection, the Civil Code 2015, and the Law on Protection of Consumer Rights No. 19/2023/QH15."
+      }
+    ],
+    "sections": [
+      {
+        "num": "01",
+        "heading": {
+          "vi": "Cam kết bảo mật tuyệt đối",
+          "en": "Absolute Confidentiality"
+        },
+        "body": [
+          {
+            "vi": "Mọi thông tin bạn chia sẻ trong quá trình tư vấn được giữ bí mật và chỉ được tiếp cận bởi những thành viên LUME trực tiếp phụ trách yêu cầu của bạn, trên nguyên tắc cần-mới-biết.",
+            "en": "All information you share during a consultation is kept confidential and accessed only by the LUME members directly handling your enquiry, on a strict need-to-know basis."
+          }
+        ]
+      },
+      {
+        "num": "02",
+        "heading": {
+          "vi": "Thông tin chúng tôi thu thập",
+          "en": "Information We Collect"
+        },
+        "body": [
+          {
+            "vi": "LUME chỉ thu thập những thông tin cần thiết để phục vụ yêu cầu tư vấn của bạn, bao gồm họ tên, số điện thoại, địa chỉ email, loại tài sản và nội dung trao đổi bạn cung cấp.",
+            "en": "LUME collects only the information necessary to serve your enquiry, including your name, phone number, email address, asset type and the message you provide."
+          }
+        ]
+      },
+      {
+        "num": "03",
+        "heading": {
+          "vi": "Mục đích và cơ sở pháp lý xử lý dữ liệu",
+          "en": "Purpose & Legal Basis"
+        },
+        "body": [
+          {
+            "vi": "Dữ liệu cá nhân của bạn được xử lý trên cơ sở sự đồng ý của bạn khi gửi yêu cầu, nhằm mục đích liên hệ, tư vấn và cung cấp dịch vụ quản trị tài sản phù hợp.",
+            "en": "Your personal data is processed on the basis of your consent when submitting an enquiry, for the purposes of contacting you, advising you and providing suitable asset-stewardship services."
+          },
+          {
+            "vi": "LUME không sử dụng dữ liệu của bạn cho bất kỳ mục đích nào ngoài phạm vi nêu trên nếu không có sự đồng ý bổ sung.",
+            "en": "LUME will not use your data for any purpose beyond the above scope without your additional consent."
+          }
+        ]
+      },
+      {
+        "num": "04",
+        "heading": {
+          "vi": "Lưu trữ và bảo vệ dữ liệu",
+          "en": "Data Storage & Protection"
+        },
+        "body": [
+          {
+            "vi": "Dữ liệu được lưu trữ an toàn với các biện pháp kỹ thuật và tổ chức phù hợp, và chỉ được giữ trong thời gian cần thiết để thực hiện mục đích tư vấn hoặc theo thời hạn luật định.",
+            "en": "Data is stored securely with appropriate technical and organisational measures, and retained only for as long as necessary to fulfil the advisory purpose or as required by law."
+          }
+        ]
+      },
+      {
+        "num": "05",
+        "heading": {
+          "vi": "Quyền của chủ thể dữ liệu",
+          "en": "Your Rights as a Data Subject"
+        },
+        "body": [
+          {
+            "vi": "Theo Nghị định 13/2023/NĐ-CP, bạn có quyền được biết, đồng ý, truy cập, chỉnh sửa, rút lại sự đồng ý, xoá, hạn chế xử lý, phản đối xử lý và khiếu nại đối với dữ liệu cá nhân của mình.",
+            "en": "Under Decree 13/2023/ND-CP, you have the right to be informed, to consent, to access, to rectify, to withdraw consent, to erase, to restrict processing, to object to processing, and to lodge a complaint regarding your personal data."
+          },
+          {
+            "vi": "Để thực hiện các quyền này, bạn có thể liên hệ với LUME qua thông tin tại mục Liên hệ bên dưới; chúng tôi sẽ phản hồi trong thời hạn luật định.",
+            "en": "To exercise these rights, you may contact LUME using the details in the Contact section below; we will respond within the statutory time limit."
+          }
+        ]
+      },
+      {
+        "num": "06",
+        "heading": {
+          "vi": "Không chia sẻ với bên thứ ba",
+          "en": "No Third-Party Disclosure"
+        },
+        "body": [
+          {
+            "vi": "LUME không bán, trao đổi hay tiết lộ dữ liệu của bạn cho bên thứ ba vì mục đích thương mại. Việc chia sẻ chỉ diễn ra khi có sự đồng ý của bạn hoặc khi pháp luật yêu cầu bởi cơ quan nhà nước có thẩm quyền.",
+            "en": "LUME does not sell, trade or disclose your data to third parties for commercial purposes. Disclosure occurs only with your consent or where required by law by a competent state authority."
+          }
+        ]
+      },
+      {
+        "num": "07",
+        "heading": {
+          "vi": "Quy trình tiếp nhận và xử lý yêu cầu",
+          "en": "Enquiry Handling Process"
+        },
+        "body": [
+          {
+            "vi": "Sau khi tiếp nhận yêu cầu, một chuyên gia của LUME sẽ liên hệ riêng với bạn để tìm hiểu nhu cầu, sắp xếp một buổi trao đổi kín đáo và đề xuất giải pháp quản trị tài sản phù hợp.",
+            "en": "Once your enquiry is received, a LUME specialist will contact you privately to understand your needs, arrange a discreet conversation, and propose a suitable asset-stewardship solution."
+          }
+        ]
+      },
+      {
+        "num": "08",
+        "heading": {
+          "vi": "Liên hệ về bảo vệ dữ liệu",
+          "en": "Contact for Data Protection"
+        },
+        "body": [
+          {
+            "vi": "Mọi yêu cầu liên quan đến dữ liệu cá nhân hoặc quyền riêng tư xin gửi về địa chỉ private@lume.vn hoặc qua hotline được công bố trên website chính thức của LUME.",
+            "en": "Any request relating to your personal data or privacy may be sent to private@lume.vn or via the hotline published on LUME's official website."
+          }
+        ]
+      }
+    ],
+    "closing": {
+      "vi": "LUME có thể cập nhật chính sách này để phù hợp với quy định pháp luật hiện hành. Phiên bản mới nhất luôn được công bố trên website chính thức của chúng tôi.",
+      "en": "LUME may update this policy to remain consistent with applicable law. The latest version is always published on our official website."
+    }
+  },
+  "founder": {
+    "eyebrow": {
+      "vi": "Thông điệp nhà sáng lập",
+      "en": "Founder's message"
+    },
+    "lines": [
+      {
+        "vi": "Tài sản giá trị cao không chỉ cần được sở hữu.",
+        "en": "High-value assets are not merely meant to be owned."
+      },
+      {
+        "vi": "Chúng cần được quản trị.",
+        "en": "They must be stewarded."
+      },
+      {
+        "vi": "Chúng cần được vận hành.",
+        "en": "They must be operated."
+      },
+      {
+        "vi": "Và hơn hết, chúng cần được phát triển thành những *di sản trường tồn*.",
+        "en": "And above all, they must be cultivated into *enduring legacies*."
+      },
+      {
+        "vi": "LUME ra đời để thực hiện sứ mệnh đó.",
+        "en": "LUME exists to fulfill that mission."
+      }
+    ],
+    "signature": "LUME",
+    "role": {
+      "vi": "Nhà sáng lập · Founder",
+      "en": "Founder"
+    }
+  },
+  "contact": {
+    "eyebrow": {
+      "vi": "Bắt đầu hành trình",
+      "en": "Begin the journey"
+    },
+    "headline": {
+      "vi": "Hãy để chúng tôi bảo vệ di sản của bạn",
+      "en": "Let us protect your legacy"
+    },
+    "body": [
+      {
+        "vi": "Một cuộc tư vấn ban đầu hoàn toàn miễn phí — chúng tôi sẽ lắng nghe và đề xuất chiến lược phù hợp nhất với mục tiêu của bạn.",
+        "en": "An initial consultation, entirely free — we will listen and propose the strategy that best fits your goals."
+      }
+    ],
+    "quote": {
+      "vi": "Tài sản lớn nhất không phải là tiền bạc — mà là sự tin tưởng của những người giao phó di sản cho chúng tôi.",
+      "en": "The greatest asset is not money — it is the trust of those who entrust their legacy to us."
+    },
+    "phone": "+84 28 3823 8888",
+    "email": "hello@lume.vn",
+    "address": {
+      "vi": "Tầng 28, Bitexco Tower, Q.1, TP.HCM",
+      "en": "28th Floor, Bitexco Tower, District 1, HCMC"
+    },
+    "assetTypes": [
+      {
+        "vi": "Dưới 10 tỷ",
+        "en": "Under 10 billion"
+      },
+      {
+        "vi": "10 – 50 tỷ",
+        "en": "10 – 50 billion"
+      },
+      {
+        "vi": "50 – 200 tỷ",
+        "en": "50 – 200 billion"
+      },
+      {
+        "vi": "Trên 200 tỷ",
+        "en": "Over 200 billion"
+      },
+      {
+        "vi": "Khác",
+        "en": "Other"
+      }
+    ],
+    "labels": {
+      "name": {
+        "vi": "Họ tên",
+        "en": "Full name"
+      },
+      "namePlaceholder": {
+        "vi": "Nguyễn Văn A",
+        "en": "Jane Doe"
+      },
+      "phone": {
+        "vi": "Điện thoại",
+        "en": "Phone"
+      },
+      "phonePlaceholder": {
+        "vi": "0901 xxx xxx",
+        "en": "0901 xxx xxx"
+      },
+      "email": {
+        "vi": "Email",
+        "en": "Email"
+      },
+      "emailPlaceholder": {
+        "vi": "email@company.com",
+        "en": "email@company.com"
+      },
+      "assetType": {
+        "vi": "Quy mô tài sản",
+        "en": "Asset size"
+      },
+      "assetTypePlaceholder": {
+        "vi": "Chọn quy mô tài sản",
+        "en": "Select asset size"
+      },
+      "message": {
+        "vi": "Nhu cầu tư vấn",
+        "en": "What you need"
+      },
+      "messagePlaceholder": {
+        "vi": "Mô tả ngắn gọn mục tiêu và nhu cầu tài sản của bạn…",
+        "en": "Briefly describe your goals and asset needs…"
+      },
+      "submit": {
+        "vi": "Gửi yêu cầu tư vấn",
+        "en": "Send your request"
+      },
+      "sending": {
+        "vi": "Đang gửi...",
+        "en": "Sending..."
+      },
+      "note": {
+        "vi": "Mọi thông tin được bảo mật tuyệt đối theo nguyên tắc minh bạch của LUME.",
+        "en": "All information is kept in absolute confidence under LUME's transparency principle."
+      }
+    },
+    "success": {
+      "title": {
+        "vi": "Cảm ơn quý khách",
+        "en": "Thank you"
+      },
+      "body": {
+        "vi": "Yêu cầu của quý khách đã được tiếp nhận. Đội ngũ LUME sẽ liên hệ trong thời gian sớm nhất để sắp xếp buổi tư vấn riêng tư.",
+        "en": "Your request has been received. The LUME team will be in touch shortly to arrange your private consultation."
+      }
+    }
+  },
+  "footer": {
+    "tagline": {
+      "vi": "Where Assets Become Legacy",
+      "en": "Where Assets Become Legacy"
+    },
+    "navTitle": {
+      "vi": "Điều hướng",
+      "en": "Navigation"
+    },
+    "contactTitle": {
+      "vi": "Liên hệ",
+      "en": "Contact"
+    },
+    "addressLines": [
+      {
+        "vi": "Tầng 28, Bitexco Tower",
+        "en": "28th Floor, Bitexco Tower"
+      },
+      {
+        "vi": "Quận 1, TP. Hồ Chí Minh",
+        "en": "District 1, Ho Chi Minh City"
+      }
+    ],
+    "hotline": "+84 28 3823 8888",
+    "email": "hello@lume.vn",
+    "linkedin": "https://www.linkedin.com/company/lume",
+    "copyright": {
+      "vi": "© 2025 LUME. All rights reserved. · lume.vn",
+      "en": "© 2025 LUME. All rights reserved. · lume.vn"
+    }
+  }
+}

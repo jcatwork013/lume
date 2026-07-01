@@ -1,0 +1,30 @@
+services:
+  lume:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: lume:latest
+    container_name: lume
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    environment:
+      LUME_ADDR: ":8080"
+      LUME_DATA_DIR: "/app/data"
+      LUME_SITE_URL: "https://lume.vn"
+      # Change these before exposing the admin panel publicly.
+      LUME_ADMIN_USER: "${LUME_ADMIN_USER:-admin}"
+      LUME_ADMIN_PASS: "${LUME_ADMIN_PASS:-lume-admin-2026}"
+      LUME_SECRET: "${LUME_SECRET:-change-me-in-production}"
+    volumes:
+      # Persist consultation submissions outside the container.
+      - lume_data:/app/data
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:8080/api/health"]
+      interval: 30s
+      timeout: 3s
+      retries: 3
+      start_period: 5s
+
+volumes:
+  lume_data:

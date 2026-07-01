@@ -1,0 +1,23 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Build output (frontend bundle is generated into the backend)
+backend/web/dist/
+dist/
+
+# Go
+*.exe
+/lume
+lume-server
+
+# Runtime data
+backend/data/
+data/
+
+# Env & editor
+.env
+.env.local
+.DS_Store
+.vscode/
+.idea/

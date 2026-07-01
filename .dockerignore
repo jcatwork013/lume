@@ -1,0 +1,17 @@
+# Build artifacts & dependencies (rebuilt inside the image)
+**/node_modules
+backend/web/dist
+backend/data
+**/*.log
+
+# Local tooling
+.git
+.gitignore
+.vscode
+.idea
+*.md
+!README.md
+
+# OS noise
+.DS_Store
+Thumbs.db

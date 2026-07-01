@@ -1,0 +1,29 @@
+# LUME — Cloudflare Tunnel mapping for lume.9bricks.com + api-lume.9bricks.com
+#
+# IMPORTANT: the LUME app is a SINGLE Go container that serves BOTH the website
+# and the API on one origin (:8080). The frontend calls the API with relative
+# /api paths, so it works on lume.9bricks.com by itself. api-lume.9bricks.com is
+# OPTIONAL and simply points at the same container (handy for direct API access).
+#
+# Both hostnames use a single-level-under-zone name (dash, not dot) so Cloudflare
+# Universal SSL (*.9bricks.com) covers them — never admin.lume.9bricks.com etc.
+#
+# Setup on the server (where the container runs):
+#   docker compose up -d --build        # app now on localhost:8080
+#   cloudflared tunnel login
+#   cloudflared tunnel create lume       # note the UUID it prints
+#   cloudflared tunnel route dns lume lume.9bricks.com
+#   cloudflared tunnel route dns lume api-lume.9bricks.com
+#   # put this file at ~/.cloudflared/config.yml (fill UUID below), then:
+#   cloudflared tunnel run lume
+
+tunnel: <YOUR_TUNNEL_UUID>
+credentials-file: /root/.cloudflared/<YOUR_TUNNEL_UUID>.json
+
+ingress:
+  - hostname: lume.9bricks.com
+    service: http://localhost:8080
+  - hostname: api-lume.9bricks.com
+    service: http://localhost:8080
+  # Catch-all (required, must be last):
+  - service: http_status:404
